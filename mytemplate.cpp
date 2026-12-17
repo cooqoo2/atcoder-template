@@ -2,6 +2,10 @@
 #define _GLIBCXX_DEBUG //[]で配列外参照をするとエラーにしてくれる
 #endif
 
+//ライブラリURL
+//https://github.com/cooqoo2/atcoder-template
+//https://github.com/double-semicolon/cp-library
+
 #include <bits/stdc++.h>
 // #include <atcoder/all>
 // using namespace atcoder;
@@ -62,18 +66,11 @@ const ll INF = 2e18;
 const ld PI = acos(-1);//π
 // clang-format on
 
-// clang-format off
-#define dump(x) cerr << #x << " = " << (x) << endl                 // 変数の値をデバッグ出力
-#define dumpv(v) do { rep(_i_, (v).size()) cerr << (v)[_i_] << ' '; cerr << endl; } while(0)     // 1次元vector全要素をデバッグ出力
-#define dumpvs(v) do { rep(_i_, (v).size()) cerr << (v)[_i_] << lf; cerr << endl; } while(0)     // 1次元vector<string>全要素をデバッグ出力
-#define dumpvv(vv) do { rep(_i_, (vv).size()) { rep(_j_, (vv)[_i_].size()) cerr << (vv)[_i_][_j_] << ' '; cerr << endl; } } while(0)  // ２次元vector全要素をデバッグ出力// clang-format on
-// clang-format on
-
-#ifdef ONLINE_JUDGE
-#define dump(x)
-#define dumpv(v)
-#define dumpvs(v)
-#define dumpvv(vv)
+#ifndef ONLINE_JUDGE
+#include "C:/competitive-programming/template/dump.h"
+#else
+#define dump(...) ((void)0)
+#define dump_if(...) ((void)0)
 #endif
 
 int main()
